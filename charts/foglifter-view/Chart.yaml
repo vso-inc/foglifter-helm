@@ -4,6 +4,6 @@ description: Helm chart for FogLifter® View app installation
 
 type: application
 
-version: 0.2.9
+version: 0.2.10
 
 appVersion: "4.13"
