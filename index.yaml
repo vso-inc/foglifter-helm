@@ -2367,6 +2367,16 @@ entries:
   foglifter-view:
   - apiVersion: v2
     appVersion: "4.13"
+    created: "2026-12-02T17:48:30.759056548Z"
+    description: Helm chart for FogLifter® View app installation
+    digest: ceb3d5301b97549bc44eca3b646c7eae0145cf9b5340e1bc802ad8c4cbaecf81
+    name: foglifter-view
+    type: application
+    urls:
+    - https://github.com/vso-inc/foglifter-helm/releases/download/foglifter-view-0.2.10/foglifter-view-0.2.10.tgz
+    version: 0.2.10
+  - apiVersion: v2
+    appVersion: "4.13"
     created: "2026-08-07T13:55:37.314776219Z"
     description: Helm chart for FogLifter® View app installation
     digest: a3ca7ebe5f12059beac72a0c7284ae3e519821b55314c5911daf745a4ebb9bd4
@@ -2565,4 +2575,4 @@ entries:
     urls:
     - https://github.com/vso-inc/foglifter-helm/releases/download/foglifter-view-0.1.0/foglifter-view-0.1.0.tgz
     version: 0.1.0
-generated: "2026-11-16T22:38:01.909247105Z"
+generated: "2026-12-02T17:48:30.759657816Z"
