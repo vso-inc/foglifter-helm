@@ -47,8 +47,10 @@ postgrest:
     jwt: ""
     # PostgREST database URI
     dbUri: ""
-  # PostgREST port
-  port: 80
+  # PostgREST port. PostgREST runs as non-root, and on containerd 1.x (e.g. AKS) non-root processes
+  # can't bind ports below 1024, so 80 crash-loops there with "bind: permission denied". 3000 is
+  # PostgREST's own default. The Service port and PGRST_HOST follow this value.
+  port: 3000
   # Resources to allocate to PostgREST workloads
   resources:
     requests:
