@@ -124,6 +124,28 @@ watch kubectl get pods -n foglifter
 
 Wait for all pods to reach `Running` state.
 
+### Step 5: Set the admin password
+
+On a new install, api-service creates the `admin` account with a random password
+that is not shown. Set your own before the first sign-in; you are prompted for it:
+
+```bash
+kubectl exec -it -n foglifter deploy/foglifter-apiservice -- \
+  node core/dist/apps/foglifter-api-service/cli.js set-password --username admin
+```
+
+The password needs at least 8 characters, with an uppercase letter, a lowercase
+letter, a digit and one of `@$!%*#?&`, and no other characters.
+
+To choose the password in advance instead, add an `ADMIN_PASSWORD` key to the API
+secret (`foglifter-api-secret`) before the first start. If it does not meet the
+rules above, api-service does not start. It is read only when the account is
+created: changing it later has no effect, so use `set-password` for that.
+
+This applies to FogLifter® releases after 5.2.0. On an install created by an
+earlier release, the admin password does not change on upgrade. If it is still
+the old default, change it with `set-password`.
+
 ## Accessing FogLifter®
 
 Retrieve the service endpoint:
