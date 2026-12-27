@@ -3,6 +3,37 @@ entries:
   foglifter:
   - apiVersion: v2
     appVersion: "4.12"
+    created: "2026-12-27T16:41:43.906215046Z"
+    dependencies:
+    - condition: mongodb-kubernetes.enabled
+      name: mongodb-kubernetes
+      repository: https://mongodb.github.io/helm-charts
+      version: 1.8.0
+    - condition: mssql.enabled
+      name: mssql
+      repository: oci://registry.gitlab.com/xrow-public/helm-mssql/charts
+      version: 1.6.1
+    - condition: traefik.enabled
+      name: traefik
+      repository: https://traefik.github.io/charts
+      version: 39.0.7
+    - condition: cloudnative-pg.enabled
+      name: cloudnative-pg
+      repository: https://cloudnative-pg.github.io/charts
+      version: 0.27.1
+    - condition: cluster.enabled
+      name: cluster
+      repository: https://cloudnative-pg.github.io/charts
+      version: 0.6.0
+    description: Helm chart for FogLifter® installation
+    digest: 7d1c21350e6362231aacd97f8e5c7b48da3ef4041dbbd4ae62edae0458f64462
+    name: foglifter
+    type: application
+    urls:
+    - https://github.com/vso-inc/foglifter-helm/releases/download/foglifter-1.9.3/foglifter-1.9.3.tgz
+    version: 1.9.3
+  - apiVersion: v2
+    appVersion: "4.12"
     created: "2026-11-16T22:38:01.908981894Z"
     dependencies:
     - condition: mongodb-kubernetes.enabled
@@ -2575,4 +2606,4 @@ entries:
     urls:
     - https://github.com/vso-inc/foglifter-helm/releases/download/foglifter-view-0.1.0/foglifter-view-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-02T17:48:30.759657816Z"
+generated: "2026-12-27T16:41:43.906503757Z"
